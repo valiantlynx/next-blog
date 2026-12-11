@@ -34,3 +34,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# PocketBase runtime data - never commit databases or storage
+pocketbase/pb_data/
